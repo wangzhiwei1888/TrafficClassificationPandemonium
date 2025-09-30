@@ -1,0 +1,159 @@
+[2025-09-24 13:42:30,163 ERROR] tshark is not installed or added to environment path.
+Traceback (most recent call last):
+  File "/home/admin/miniconda3/envs/pcap37/lib/python3.7/site-packages/flowcontainer/reader.py", line 95, in read
+    process = Popen(command, stdout=PIPE, stderr=PIPE)
+  File "/home/admin/miniconda3/envs/pcap37/lib/python3.7/subprocess.py", line 800, in __init__
+    restore_signals, start_new_session)
+  File "/home/admin/miniconda3/envs/pcap37/lib/python3.7/subprocess.py", line 1551, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+PermissionError: [Errno 13] Permission denied: 'tshark'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/admin/miniconda3/envs/pcap37/lib/python3.7/site-packages/flowcontainer/reader.py", line 99, in read
+    raise  EnvironmentError('tshark is not installed or added to environment path.')
+OSError: tshark is not installed or added to environment path.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/admin/TrafficClassificationPandemonium/preprocess/process_pcap_with_flowcontainer.py", line 102, in getPcapIPLength
+    pay, seq = get_pay_seq(pcap, threshold, ip_length, packet_num, byte_num)
+  File "/home/admin/TrafficClassificationPandemonium/preprocess/process_pcap_with_flowcontainer.py", line 38, in get_pay_seq
+    result = extract(pcap, extension=['tcp.payload', 'udp.payload'])
+  File "/home/admin/miniconda3/envs/pcap37/lib/python3.7/site-packages/flowcontainer/extractor.py", line 34, in extract
+    result = reader.read(infile,filter,extension,ip_layer,cmd_parameter=cmd_parameter)
+  File "/home/admin/miniconda3/envs/pcap37/lib/python3.7/site-packages/flowcontainer/reader.py", line 112, in read
+    raise EnvironmentError(ex)
+OSError: tshark is not installed or added to environment path.
+[2025-09-24 13:42:59,618 ERROR] tshark is not installed or added to environment path.
+Traceback (most recent call last):
+  File "/home/admin/miniconda3/envs/pcap37/lib/python3.7/site-packages/flowcontainer/reader.py", line 95, in read
+    process = Popen(command, stdout=PIPE, stderr=PIPE)
+  File "/home/admin/miniconda3/envs/pcap37/lib/python3.7/subprocess.py", line 800, in __init__
+    restore_signals, start_new_session)
+  File "/home/admin/miniconda3/envs/pcap37/lib/python3.7/subprocess.py", line 1551, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+PermissionError: [Errno 13] Permission denied: 'tshark'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/admin/miniconda3/envs/pcap37/lib/python3.7/site-packages/flowcontainer/reader.py", line 99, in read
+    raise  EnvironmentError('tshark is not installed or added to environment path.')
+OSError: tshark is not installed or added to environment path.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/admin/TrafficClassificationPandemonium/preprocess/process_pcap_with_flowcontainer.py", line 102, in getPcapIPLength
+    pay, seq = get_pay_seq(pcap, threshold, ip_length, packet_num, byte_num)
+  File "/home/admin/TrafficClassificationPandemonium/preprocess/process_pcap_with_flowcontainer.py", line 38, in get_pay_seq
+    result = extract(pcap, extension=['tcp.payload', 'udp.payload'])
+  File "/home/admin/miniconda3/envs/pcap37/lib/python3.7/site-packages/flowcontainer/extractor.py", line 34, in extract
+    result = reader.read(infile,filter,extension,ip_layer,cmd_parameter=cmd_parameter)
+  File "/home/admin/miniconda3/envs/pcap37/lib/python3.7/site-packages/flowcontainer/reader.py", line 112, in read
+    raise EnvironmentError(ex)
+OSError: tshark is not installed or added to environment path.
+[2025-09-24 13:45:18,444 INFO] 提取完成了qq的数据
+[2025-09-24 13:45:20,503 INFO] 提取完成了taobao的数据
+[2025-09-24 13:45:23,308 INFO] 提取完成了weixin的数据
+[2025-09-24 13:45:23,311 INFO] 提取完成了数据
+[2025-09-24 13:45:23,312 INFO] 标签与序号的对应关系:{'qq': 0, 'taobao': 1, 'weixin': 2}
+[2025-09-24 13:45:23,312 INFO] 序号与标签的对应关系:{0: 'qq', 1: 'taobao', 2: 'weixin'}
+[2025-09-24 13:45:23,312 INFO] pay_list shape:(505, 1024)
+[2025-09-24 13:45:23,312 INFO] seq_list shape:(505, 128)
+[2025-09-24 13:45:23,312 INFO] label_list shape:(505,)
+[2025-09-24 13:45:23,320 INFO] 数据划分为训练集与测试集，训练集比例为0.8
+[2025-09-24 13:46:46,249 INFO] 提取完成了qq的数据
+[2025-09-24 13:46:48,283 INFO] 提取完成了taobao的数据
+[2025-09-24 13:46:51,020 INFO] 提取完成了weixin的数据
+[2025-09-24 13:46:51,024 INFO] 提取完成了数据
+[2025-09-24 13:46:51,024 INFO] 标签与序号的对应关系:{'qq': 0, 'taobao': 1, 'weixin': 2}
+[2025-09-24 13:46:51,025 INFO] 序号与标签的对应关系:{0: 'qq', 1: 'taobao', 2: 'weixin'}
+[2025-09-24 13:46:51,025 INFO] pay_list shape:(505, 1024)
+[2025-09-24 13:46:51,025 INFO] seq_list shape:(505, 128)
+[2025-09-24 13:46:51,025 INFO] label_list shape:(505,)
+[2025-09-24 13:46:51,034 INFO] 数据划分为训练集与测试集，训练集比例为0.8
+[2025-09-25 09:23:03,289 INFO] 提取完成了qq的数据
+[2025-09-25 09:23:05,306 INFO] 提取完成了taobao的数据
+[2025-09-25 09:23:08,027 INFO] 提取完成了weixin的数据
+[2025-09-25 09:23:08,031 INFO] 提取完成了数据
+[2025-09-25 09:23:08,031 INFO] 标签与序号的对应关系:{'qq': 0, 'taobao': 1, 'weixin': 2}
+[2025-09-25 09:23:08,031 INFO] 序号与标签的对应关系:{0: 'qq', 1: 'taobao', 2: 'weixin'}
+[2025-09-25 09:23:08,031 INFO] pay_list shape:(505, 1024)
+[2025-09-25 09:23:08,032 INFO] seq_list shape:(505, 128)
+[2025-09-25 09:23:08,032 INFO] label_list shape:(505,)
+[2025-09-25 09:23:08,041 INFO] 数据划分为训练集与测试集，训练集比例为0.9
+[2025-09-25 09:51:04,774 INFO] 提取完成了qq的数据
+[2025-09-25 09:51:06,812 INFO] 提取完成了taobao的数据
+[2025-09-25 09:51:09,550 INFO] 提取完成了weixin的数据
+[2025-09-25 09:51:09,554 INFO] 提取完成了数据
+[2025-09-25 09:51:09,554 INFO] 标签与序号的对应关系:{'qq': 0, 'taobao': 1, 'weixin': 2}
+[2025-09-25 09:51:09,554 INFO] 序号与标签的对应关系:{0: 'qq', 1: 'taobao', 2: 'weixin'}
+[2025-09-25 09:51:09,554 INFO] pay_list shape:(505, 1024)
+[2025-09-25 09:51:09,554 INFO] seq_list shape:(505, 128)
+[2025-09-25 09:51:09,554 INFO] label_list shape:(505,)
+[2025-09-25 09:51:09,661 INFO] 数据划分为训练集与测试集，训练集比例为0.8
+[2025-09-25 09:59:10,224 INFO] 提取完成了qq的数据
+[2025-09-25 09:59:12,246 INFO] 提取完成了taobao的数据
+[2025-09-25 09:59:14,986 INFO] 提取完成了huawei的数据
+[2025-09-25 09:59:14,990 INFO] 提取完成了数据
+[2025-09-25 09:59:14,990 INFO] 标签与序号的对应关系:{'qq': 0, 'taobao': 1, 'huawei': 2}
+[2025-09-25 09:59:14,990 INFO] 序号与标签的对应关系:{0: 'qq', 1: 'taobao', 2: 'huawei'}
+[2025-09-25 09:59:14,990 INFO] pay_list shape:(505, 1024)
+[2025-09-25 09:59:14,990 INFO] seq_list shape:(505, 128)
+[2025-09-25 09:59:14,990 INFO] label_list shape:(505,)
+[2025-09-25 09:59:15,097 INFO] 数据划分为训练集与测试集，训练集比例为0.8
+[2025-09-25 10:00:09,879 INFO] 提取完成了qq的数据
+[2025-09-25 10:00:11,902 INFO] 提取完成了taobao的数据
+[2025-09-25 10:00:14,640 INFO] 提取完成了bilibili的数据
+[2025-09-25 10:00:14,644 INFO] 提取完成了数据
+[2025-09-25 10:00:14,644 INFO] 标签与序号的对应关系:{'qq': 0, 'taobao': 1, 'bilibili': 2}
+[2025-09-25 10:00:14,644 INFO] 序号与标签的对应关系:{0: 'qq', 1: 'taobao', 2: 'bilibili'}
+[2025-09-25 10:00:14,644 INFO] pay_list shape:(505, 1024)
+[2025-09-25 10:00:14,644 INFO] seq_list shape:(505, 128)
+[2025-09-25 10:00:14,644 INFO] label_list shape:(505,)
+[2025-09-25 10:00:14,655 INFO] 数据划分为训练集与测试集，训练集比例为0.8
+[2025-09-25 10:04:48,069 INFO] 提取完成了qq的数据
+[2025-09-25 10:04:50,092 INFO] 提取完成了taobao的数据
+[2025-09-25 10:04:52,809 INFO] 提取完成了weixin的数据
+[2025-09-25 10:04:52,813 INFO] 提取完成了数据
+[2025-09-25 10:04:52,813 INFO] 标签与序号的对应关系:{'qq': 0, 'taobao': 1, 'weixin': 2}
+[2025-09-25 10:04:52,813 INFO] 序号与标签的对应关系:{0: 'qq', 1: 'taobao', 2: 'weixin'}
+[2025-09-25 10:04:52,813 INFO] pay_list shape:(505, 1024)
+[2025-09-25 10:04:52,813 INFO] seq_list shape:(505, 128)
+[2025-09-25 10:04:52,813 INFO] label_list shape:(505,)
+[2025-09-25 10:04:52,925 INFO] 数据划分为训练集与测试集，训练集比例为0.8
+[2025-09-25 11:18:09,653 INFO] 提取完成了qq的数据
+[2025-09-25 11:18:11,655 INFO] 提取完成了taobao的数据
+[2025-09-25 11:18:14,347 INFO] 提取完成了weixin的数据
+[2025-09-25 11:18:14,768 INFO] 提取完成了bilibili的数据
+[2025-09-25 11:18:14,772 INFO] 提取完成了数据
+[2025-09-25 11:18:14,772 INFO] 标签与序号的对应关系:{'qq': 0, 'taobao': 1, 'weixin': 2, 'bilibili': 3}
+[2025-09-25 11:18:14,772 INFO] 序号与标签的对应关系:{0: 'qq', 1: 'taobao', 2: 'weixin', 3: 'bilibili'}
+[2025-09-25 11:18:14,772 INFO] pay_list shape:(506, 1024)
+[2025-09-25 11:18:14,772 INFO] seq_list shape:(506, 128)
+[2025-09-25 11:18:14,772 INFO] label_list shape:(506,)
+[2025-09-25 11:18:14,877 INFO] 数据划分为训练集与测试集，训练集比例为0.8
+[2025-09-25 14:49:21,657 INFO] 提取完成了qq的数据
+[2025-09-25 14:49:23,707 INFO] 提取完成了taobao的数据
+[2025-09-25 14:49:26,454 INFO] 提取完成了weixin的数据
+[2025-09-25 14:49:26,458 INFO] 提取完成了数据
+[2025-09-25 14:49:26,458 INFO] 标签与序号的对应关系:{'qq': 0, 'taobao': 1, 'weixin': 2}
+[2025-09-25 14:49:26,458 INFO] 序号与标签的对应关系:{0: 'qq', 1: 'taobao', 2: 'weixin'}
+[2025-09-25 14:49:26,458 INFO] pay_list shape:(505, 1024)
+[2025-09-25 14:49:26,458 INFO] seq_list shape:(505, 128)
+[2025-09-25 14:49:26,458 INFO] label_list shape:(505,)
+[2025-09-25 14:49:26,519 INFO] 数据划分为训练集与测试集，训练集比例为0.8
+[2025-09-25 17:38:26,270 INFO] 提取完成了taobao的数据
+[2025-09-25 17:38:29,006 INFO] 提取完成了weixin的数据
+[2025-09-25 17:38:31,131 INFO] 提取完成了qqvideo的数据
+[2025-09-25 17:38:31,135 INFO] 提取完成了数据
+[2025-09-25 17:38:31,135 INFO] 标签与序号的对应关系:{'taobao': 0, 'weixin': 1, 'qqvideo': 2}
+[2025-09-25 17:38:31,135 INFO] 序号与标签的对应关系:{0: 'taobao', 1: 'weixin', 2: 'qqvideo'}
+[2025-09-25 17:38:31,135 INFO] pay_list shape:(505, 1024)
+[2025-09-25 17:38:31,135 INFO] seq_list shape:(505, 128)
+[2025-09-25 17:38:31,135 INFO] label_list shape:(505,)
+[2025-09-25 17:38:31,241 INFO] 数据划分为训练集与测试集，训练集比例为0.8
